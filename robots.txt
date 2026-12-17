@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://metalroofingmidlandtx.pages.dev/sitemap.xml
